@@ -1,0 +1,57 @@
+# ── Java / Maven ──────────────────────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*.log
+
+# ── Spring Boot sensitive config ──────────────────────────────────────────
+application-local.yml
+application-prod.yml
+application-secret.yml
+**/src/main/resources/application-local*.yml
+**/src/main/resources/application-prod*.yml
+
+# ── Node / Frontend ───────────────────────────────────────────────────────
+node_modules/
+dist/
+.vite/
+
+# ── Environment files ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.*.local
+*.env
+
+# ── Android ───────────────────────────────────────────────────────────────
+*.apk
+*.aab
+*.keystore
+*.jks
+local.properties
+android-employee-app/.gradle/
+android-employee-app/build/
+android-employee-app/app/build/
+
+# ── IDE ───────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+
+# ── OS ────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Database dumps ────────────────────────────────────────────────────────
+*.sql.bak
+*.dump
+*.backup
+
+# ── Gradle ───────────────────────────────────────────────────────────────
+.gradle/
+gradle-wrapper.jar
